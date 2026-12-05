@@ -1,6 +1,6 @@
 cask "mtcode-portal" do
   version "1.0.1"
-  sha256 "aef5cced72e5469cab82a1638ed37c5b9a5a4f536d4f80009dc9b8245222e49f"
+  sha256 "9cf620d092d4956369f79617577a13a8c7f6c9da6880514d07f724c3d1a258eb"
 
   url "https://mtcodeai.com/downloads/mtcode-portal/MTCodePortal-macOS-Universal.dmg"
   name "MTCode Portal"
