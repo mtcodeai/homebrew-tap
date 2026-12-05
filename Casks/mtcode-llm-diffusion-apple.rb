@@ -19,8 +19,8 @@
 # "Install MTCode Backend.command" from the mounted dmg.
 
 cask "mtcode-llm-diffusion-apple" do
-  version "1.0.0"
-  sha256 "419fb6cb4fef732358ea987cf9de62267d82640be5a3f8639c3724bf86691378"
+  version "1.0.1"
+  sha256 "8e37d849c5cd0656b4ae370d28e5292f64cb8803b8194f23fcaab4f7266dd948"
 
   url "https://mtcodeai.com/downloads/mtcode-llm-diffusion/MTCodeLLMDiffusion-Apple-macOS-ARM64.dmg"
   name "MTCode LLM-Diffusion Apple Backend"
