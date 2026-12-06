@@ -20,7 +20,7 @@
 
 cask "mtcode-llm-diffusion-apple" do
   version "1.0.1"
-  sha256 "8e37d849c5cd0656b4ae370d28e5292f64cb8803b8194f23fcaab4f7266dd948"
+  sha256 "9da87b43f419ff69e6ac56416429789f224313a8aa0c40f41ebe05291c314788"
 
   url "https://mtcodeai.com/downloads/mtcode-llm-diffusion/MTCodeLLMDiffusion-Apple-macOS-ARM64.dmg"
   name "MTCode LLM-Diffusion Apple Backend"
