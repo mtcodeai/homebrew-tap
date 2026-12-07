@@ -1,6 +1,6 @@
 cask "mtcode-server" do
   version "1.0.1"
-  sha256 "92dfd34ac7191c52e18be27e1e19e2867a4fd0bea4e2e0afcf04b661cec4e0b6"
+  sha256 "2102441a4a32786f7734f3f123dec2866b169ec0f4be2824cbfec981a93a3c0f"
 
   url "https://mtcodeai.com/downloads/mtcode-server/MTCodeServer-macOS-Universal.dmg"
   name "MTCode Server"
